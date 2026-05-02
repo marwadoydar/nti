@@ -1,2 +1,6 @@
 line 1
+<<<<<<< HEAD
 line master
+=======
+line 2
+>>>>>>> testing
